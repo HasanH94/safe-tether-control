@@ -1,0 +1,12 @@
+{
+"50 Hz x1": {"pid": {"kp": 2800.0, "ki": 100, "kd": 1400}, "shadow": {"alpha": 2, "k1": 400, "k2": 5}, "projection": {"alpha": 2, "k1": 700, "k2": 5}},
+"50 Hz x1 gust x5": {"pid": {"kp": 2800.0, "ki": 100, "kd": 1400}, "shadow": {"alpha": 2, "k1": 700, "k2": 0}, "projection": {"alpha": 2, "k1": 700, "k2": 5}},
+"50 Hz x2": {"pid": {"kp": 5600.0, "ki": 100, "kd": 1400}, "shadow": {"alpha": 4, "k1": 200, "k2": 5}, "projection": {"alpha": 2, "k1": 1000, "k2": 5}},
+"50 Hz x3": {"pid": {"kp": 5600.0, "ki": 100, "kd": 1400}, "shadow": {"alpha": 4, "k1": 400, "k2": 5}, "projection": {"alpha": 2, "k1": 1000, "k2": 0}},
+"25 Hz x1": {"pid": {"kp": 1400.0, "ki": 100, "kd": 700}, "shadow": {"alpha": 1, "k1": 400, "k2": 5}, "projection": {"alpha": 1, "k1": 400, "k2": 5}},
+"25 Hz x2": {"pid": {"kp": 1400.0, "ki": 0, "kd": 700}, "shadow": {"alpha": 2, "k1": 400, "k2": 0}, "projection": {"alpha": 2, "k1": 400, "k2": 0}},
+"25 Hz x3": {"pid": {"kp": 2800.0, "ki": 100, "kd": 700}, "shadow": {"alpha": 2, "k1": 400, "k2": 0}, "projection": {"alpha": 2, "k1": 200, "k2": 0}},
+"10 Hz x1": {"pid": {"kp": 400.0, "ki": 0, "kd": 200}, "shadow": {"alpha": 1, "k1": 400, "k2": 0}, "projection": {"alpha": 2, "k1": 200, "k2": 0}},
+"10 Hz x2": {"pid": {"kp": 400.0, "ki": 100, "kd": 200}, "shadow": {"alpha": 1, "k1": 400, "k2": 0}, "projection": {"alpha": 1, "k1": 50, "k2": 0}},
+"10 Hz x3": {"pid": {"kp": 400.0, "ki": 0, "kd": 200}, "shadow": {"alpha": 1, "k1": 400, "k2": 5}, "projection": {"alpha": 1, "k1": 50, "k2": 5}}
+}

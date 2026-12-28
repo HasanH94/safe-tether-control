@@ -1,0 +1,15 @@
+[
+{"test": "laws", "law": "original", "unsafe_runs": 0.0, "iae": 38.5799, "settling": 0.34, "correction": 116643.5967, "above_limit": 99.6555},
+{"test": "laws", "law": "projection", "unsafe_runs": 0.0, "iae": 1.2486, "settling": 0.34, "correction": 1159.5858, "above_limit": 99.8403},
+{"test": "laws", "law": "frozen", "unsafe_runs": 0.0, "iae": 1.9383, "settling": 0.34, "correction": 799.4931, "above_limit": 77.8151},
+{"test": "laws", "law": "hedged_learning", "unsafe_runs": 0.0, "iae": 1.4564, "settling": 0.52, "correction": 729.7445, "above_limit": 72.8571},
+{"test": "laws", "law": "hedged_reference", "unsafe_runs": 0.0, "iae": 1.9553, "settling": 0.98, "correction": 51.329, "above_limit": 13.5546},
+{"test": "laws", "law": "shadow", "unsafe_runs": 0.0, "iae": 1.9095, "settling": 0.78, "correction": 43.4003, "above_limit": 7.8235},
+{"test": "load_change", "law": "pid", "error_before_mm": 1.4036, "error_after_mm": 7.2301, "s_min": 0.9849, "s_max": 1.0264},
+{"test": "load_change", "law": "shadow", "error_before_mm": 1.6367, "error_after_mm": 2.8945, "s_min": 0.9707, "s_max": 1.0352},
+{"test": "load_change", "law": "projection", "error_before_mm": 1.3562, "error_after_mm": 2.1898, "s_min": 0.9837, "s_max": 1.022},
+{"test": "model", "law": "original", "load_error_before": 2.6429, "inertia_error_before": 1.9277, "load_error": 5.4987, "inertia_error": 3.6622, "correction": 159.2762},
+{"test": "model", "law": "projection", "load_error_before": 2.6429, "inertia_error_before": 1.9277, "load_error": 7.0218, "inertia_error": 6.4359, "correction": 91.1027},
+{"test": "model", "law": "frozen", "load_error_before": 2.6429, "inertia_error_before": 1.9277, "load_error": 1.952, "inertia_error": 0.6769, "correction": 42.9497},
+{"test": "model", "law": "shadow", "load_error_before": 2.6429, "inertia_error_before": 1.9277, "load_error": 1.4395, "inertia_error": 0.7565, "correction": 0.8949}
+]

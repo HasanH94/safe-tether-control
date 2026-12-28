@@ -1,0 +1,12 @@
+[
+{"filter": "none", "unsafe_runs": 100, "broken": 23, "infeasible": 0, "depth_mm": 2222.1, "s_min": -0.002, "s_max": 5.222, "iae_unsafe": 5.6979},
+{"filter": "dcbf", "unsafe_runs": 100, "broken": 0, "infeasible": 6946, "depth_mm": 39.1, "s_min": 0.261, "s_max": 3.036, "iae_unsafe": 1.2637},
+{"filter": "predictive", "unsafe_runs": 100, "broken": 0, "infeasible": 15567, "depth_mm": 39.5, "s_min": 0.26, "s_max": 3.033, "iae_unsafe": 1.2797},
+{"filter": "dcbf_delay", "unsafe_runs": 100, "broken": 0, "infeasible": 6813, "depth_mm": 31.9, "s_min": 0.268, "s_max": 3.031, "iae_unsafe": 1.2707},
+{"filter": "measurement_robust", "unsafe_runs": 37, "broken": 0, "infeasible": 19999, "depth_mm": 13.5, "s_min": 0.287, "s_max": 3.002, "iae_unsafe": 1.2832},
+{"filter": "input_delay", "unsafe_runs": 0, "broken": 0, "infeasible": 6761, "depth_mm": 0.0, "s_min": 0.317, "s_max": 2.983, "iae_unsafe": 1.2646},
+{"filter": "dcbf_delay_margin", "unsafe_runs": 0, "broken": 0, "infeasible": 7132, "depth_mm": 0.0, "s_min": 0.318, "s_max": 2.981, "iae_unsafe": 1.2995},
+{"filter": "robust_sampled_data", "unsafe_runs": 0, "broken": 0, "infeasible": 1970, "depth_mm": 0.0, "s_min": 0.327, "s_max": 2.974, "iae_unsafe": 1.2624},
+{"filter": "sampled_data_delay", "unsafe_runs": 0, "broken": 0, "infeasible": 11638, "depth_mm": 0.0, "s_min": 0.316, "s_max": 2.984, "iae_unsafe": 1.2545},
+{"filter": "proposed", "unsafe_runs": 0, "broken": 0, "infeasible": 7, "depth_mm": 0.0, "s_min": 0.348, "s_max": 2.953, "iae_unsafe": 1.2608}
+]
